@@ -1,0 +1,11 @@
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\bin\Debug\SpaceToDoList.exe.config
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\bin\Debug\SpaceToDoList.exe
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\bin\Debug\SpaceToDoList.pdb
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.csproj.AssemblyReference.cache
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.Properties.Resources.resources
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.csproj.GenerateResource.cache
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.csproj.CoreCompileInputs.cache
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.exe
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.pdb
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.exe.config
+E:\Study\Programming\Programming With Abo Hadhood\Phase 2\C# Projects\SpaceToDoList\obj\Debug\SpaceToDoList.frmSpaceToDoList.resources
